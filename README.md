@@ -1,6 +1,6 @@
 # RealVul-Online
 
-### Deep Learning-Based Web Application Vulnerability Detection Framework
+### Framework for detecting security vulnerabilities in web applications using deep learning
 
 RealVul-Online is an academic graduation project focused on detecting security vulnerabilities in web applications using deep learning techniques.
 
